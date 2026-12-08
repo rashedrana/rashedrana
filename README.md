@@ -1,6 +1,6 @@
 # Hi, I'm Rashed Rana
 
-Master's student in Artificial Intelligence in Germany· BSc background in Computer Science (AIUB)
+Master's student in Artificial Intelligence in Germany· BSc background in Computer Science (AIUB).
 Python developer focused on Data, Machine Learning and NLP
 I work with Data priprline, pandas, NumPy, scikit-learn, matplotlib and SQLite
 Open-source contributor — three merged PRs: two in PyTorch (pytorch/pytorch#204538, pytorch/pytorch#206165) and one in Matplotlib (matplotlib/matplotlib#32687)
